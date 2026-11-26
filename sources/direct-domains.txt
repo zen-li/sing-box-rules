@@ -157,8 +157,8 @@ gov.cn
 
 # HY2/VPS
 sdmgr.huluti.com
-laxmgr.huluti.com
-gh.laxmgr.huluti.com
+dmigr.huluti.com
+gh.dmigr.huluti.com
 lahy.huluti.com
 
 

@@ -1,21 +1,21 @@
 {
   "format": "sing-box-rule-set-manifest",
   "version": "1.0",
-  "generated": "2026-11-08T16:09:35.883Z",
+  "generated": "2026-11-26T01:35:48.722Z",
   "rules": [
     {
       "name": "direct-domains",
       "type": "domain-suffix",
       "file": "direct-domains.srs",
-      "size": 2312,
+      "size": 2310,
       "rules": {
         "total": 135,
         "valid": 135,
         "invalid": 0,
         "duplicate": 0
       },
-      "checksum": "4588c739",
-      "lastModified": "2026-09-28T15:19:01.461Z",
+      "checksum": "31e0154f",
+      "lastModified": "2026-11-15T19:30:28.913Z",
       "description": "Direct connection domain rules"
     },
     {
