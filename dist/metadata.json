@@ -1,11 +1,11 @@
 {
   "version": "1.0.0",
-  "generated": "2026-12-05T14:08:13.483Z",
+  "generated": "2026-12-05T14:09:10.786Z",
   "repository": {
     "url": "git@github.com:zen-li/sing-box-rules.git",
     "branch": "main",
-    "commit": "0310a04662718d956d2c71ee3b6842f39a669f36",
-    "commitTime": "2026-12-05T22:02:46+08:00",
+    "commit": "c34befac2ce192b05ace9c22d662440f52cfdba7",
+    "commitTime": "2026-12-05T22:08:13+08:00",
     "isDirty": true
   },
   "rules": {
@@ -74,15 +74,15 @@
         "file": "proxy-domains.txt",
         "type": "domain-suffix",
         "exists": true,
-        "size": 5990,
-        "lastModified": "2026-12-05T14:02:28.799Z",
+        "size": 5973,
+        "lastModified": "2026-12-05T14:09:03.455Z",
         "rules": {
-          "total": 428,
-          "valid": 428,
+          "total": 427,
+          "valid": 427,
           "invalid": 0,
           "duplicate": 0
         },
-        "checksum": "ec39812",
+        "checksum": "763dbf27",
         "output": "proxy-domains.srs"
       },
       {
@@ -136,7 +136,7 @@
         "file": "direct-domains.srs",
         "exists": true,
         "size": 1048,
-        "lastModified": "2026-12-05T14:08:13.007Z",
+        "lastModified": "2026-12-05T14:09:10.283Z",
         "checksum": "662e5488",
         "source": "direct-domains.txt"
       },
@@ -144,7 +144,7 @@
         "file": "dns-direct-domains.srs",
         "exists": true,
         "size": 343,
-        "lastModified": "2026-12-05T14:08:13.042Z",
+        "lastModified": "2026-12-05T14:09:10.321Z",
         "checksum": "45cbb8ac",
         "source": "dns-direct-domains.txt"
       },
@@ -152,7 +152,7 @@
         "file": "direct-ips.srs",
         "exists": true,
         "size": 217,
-        "lastModified": "2026-12-05T14:08:13.078Z",
+        "lastModified": "2026-12-05T14:09:10.359Z",
         "checksum": "5387b38b",
         "source": "direct-ips.txt"
       },
@@ -160,23 +160,23 @@
         "file": "direct-process.srs",
         "exists": true,
         "size": 117,
-        "lastModified": "2026-12-05T14:08:13.112Z",
+        "lastModified": "2026-12-05T14:09:10.396Z",
         "checksum": "7c3f8cc7",
         "source": "direct-process.txt"
       },
       {
         "file": "proxy-domains.srs",
         "exists": true,
-        "size": 3155,
-        "lastModified": "2026-12-05T14:08:13.148Z",
-        "checksum": "4796f1c4",
+        "size": 3140,
+        "lastModified": "2026-12-05T14:09:10.434Z",
+        "checksum": "5230a787",
         "source": "proxy-domains.txt"
       },
       {
         "file": "proxy-domains-private.srs",
         "exists": true,
         "size": 1690,
-        "lastModified": "2026-12-05T14:08:13.184Z",
+        "lastModified": "2026-12-05T14:09:10.470Z",
         "checksum": "79557460",
         "source": "proxy-domains-private.txt"
       },
@@ -184,7 +184,7 @@
         "file": "proxy-ips.srs",
         "exists": true,
         "size": 676,
-        "lastModified": "2026-12-05T14:08:13.217Z",
+        "lastModified": "2026-12-05T14:09:10.507Z",
         "checksum": "1954d3b0",
         "source": "proxy-ips.txt"
       },
@@ -192,7 +192,7 @@
         "file": "proxy-process.srs",
         "exists": true,
         "size": 67,
-        "lastModified": "2026-12-05T14:08:13.252Z",
+        "lastModified": "2026-12-05T14:09:10.542Z",
         "checksum": "147e6da8",
         "source": "proxy-process.txt"
       }
@@ -200,8 +200,8 @@
     "summary": {
       "totalSourceFiles": 8,
       "validSourceFiles": 8,
-      "totalRules": 1035,
-      "validRules": 1035,
+      "totalRules": 1034,
+      "validRules": 1034,
       "builtFiles": 8
     }
   },

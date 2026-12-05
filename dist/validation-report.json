@@ -59,8 +59,8 @@
       "errors": [],
       "warnings": [],
       "stats": {
-        "total": 428,
-        "valid": 428,
+        "total": 427,
+        "valid": 427,
         "invalid": 0,
         "duplicate": 0
       }
@@ -129,8 +129,8 @@
     "total_files": 11,
     "valid_files": 11,
     "invalid_files": 0,
-    "total_rules": 1035,
-    "valid_rules": 1035,
+    "total_rules": 1034,
+    "valid_rules": 1034,
     "invalid_rules": 0
   }
 }
