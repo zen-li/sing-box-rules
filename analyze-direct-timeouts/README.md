@@ -126,6 +126,7 @@ python3 analyze-direct-timeouts/analyze.py --help
 | `reports/history.json` | 跨日 IP/CIDR 处理历史（防重复追加） |
 | `reports/geoip-cache.json` | GeoIP 查询缓存 |
 | `reports/latest.txt` | 人类可读摘要 |
+| `reports/cn-persistent-timeouts.txt` | 达到阈值的国内（`--country-skip`）超时 IP。只供人工决定是否拒绝，**不**进入 `proxy-ips` |
 
 ### 报告分类
 

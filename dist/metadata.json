@@ -1,11 +1,11 @@
 {
   "version": "1.0.0",
-  "generated": "2026-11-26T01:35:48.722Z",
+  "generated": "2026-12-05T14:02:46.024Z",
   "repository": {
     "url": "git@github.com:zen-li/sing-box-rules.git",
     "branch": "main",
-    "commit": "5b7536c9e565a68afabd0b02dba5ffcbe0497cf0",
-    "commitTime": "2026-11-09T00:09:36+08:00",
+    "commit": "4cddfb853d832bb88e9781b9336cd30dfbc46eda",
+    "commitTime": "2026-11-26T09:35:48+08:00",
     "isDirty": true
   },
   "rules": {
@@ -44,15 +44,15 @@
         "file": "direct-ips.txt",
         "type": "ip-cidr",
         "exists": true,
-        "size": 1065,
-        "lastModified": "2026-06-26T12:37:34.274Z",
+        "size": 1208,
+        "lastModified": "2026-11-30T01:11:50.101Z",
         "rules": {
           "total": 28,
           "valid": 28,
           "invalid": 0,
           "duplicate": 0
         },
-        "checksum": "5ea2bff5",
+        "checksum": "d621485",
         "output": "direct-ips.srs"
       },
       {
@@ -74,15 +74,15 @@
         "file": "proxy-domains.txt",
         "type": "domain-suffix",
         "exists": true,
-        "size": 5972,
-        "lastModified": "2026-11-08T16:08:23.884Z",
+        "size": 5990,
+        "lastModified": "2026-12-05T14:02:28.799Z",
         "rules": {
-          "total": 427,
-          "valid": 427,
+          "total": 428,
+          "valid": 428,
           "invalid": 0,
           "duplicate": 0
         },
-        "checksum": "566516af",
+        "checksum": "ec39812",
         "output": "proxy-domains.srs"
       },
       {
@@ -136,7 +136,7 @@
         "file": "direct-domains.srs",
         "exists": true,
         "size": 1048,
-        "lastModified": "2026-11-26T01:35:48.242Z",
+        "lastModified": "2026-12-05T14:02:45.519Z",
         "checksum": "662e5488",
         "source": "direct-domains.txt"
       },
@@ -144,7 +144,7 @@
         "file": "dns-direct-domains.srs",
         "exists": true,
         "size": 343,
-        "lastModified": "2026-11-26T01:35:48.281Z",
+        "lastModified": "2026-12-05T14:02:45.554Z",
         "checksum": "45cbb8ac",
         "source": "dns-direct-domains.txt"
       },
@@ -152,7 +152,7 @@
         "file": "direct-ips.srs",
         "exists": true,
         "size": 217,
-        "lastModified": "2026-11-26T01:35:48.316Z",
+        "lastModified": "2026-12-05T14:02:45.590Z",
         "checksum": "5387b38b",
         "source": "direct-ips.txt"
       },
@@ -160,23 +160,23 @@
         "file": "direct-process.srs",
         "exists": true,
         "size": 117,
-        "lastModified": "2026-11-26T01:35:48.352Z",
+        "lastModified": "2026-12-05T14:02:45.628Z",
         "checksum": "7c3f8cc7",
         "source": "direct-process.txt"
       },
       {
         "file": "proxy-domains.srs",
         "exists": true,
-        "size": 3140,
-        "lastModified": "2026-11-26T01:35:48.389Z",
-        "checksum": "5230a787",
+        "size": 3155,
+        "lastModified": "2026-12-05T14:02:45.665Z",
+        "checksum": "4796f1c4",
         "source": "proxy-domains.txt"
       },
       {
         "file": "proxy-domains-private.srs",
         "exists": true,
         "size": 1690,
-        "lastModified": "2026-11-26T01:35:48.423Z",
+        "lastModified": "2026-12-05T14:02:45.703Z",
         "checksum": "79557460",
         "source": "proxy-domains-private.txt"
       },
@@ -184,7 +184,7 @@
         "file": "proxy-ips.srs",
         "exists": true,
         "size": 671,
-        "lastModified": "2026-11-26T01:35:48.458Z",
+        "lastModified": "2026-12-05T14:02:45.739Z",
         "checksum": "48a75185",
         "source": "proxy-ips.txt"
       },
@@ -192,7 +192,7 @@
         "file": "proxy-process.srs",
         "exists": true,
         "size": 67,
-        "lastModified": "2026-11-26T01:35:48.491Z",
+        "lastModified": "2026-12-05T14:02:45.774Z",
         "checksum": "147e6da8",
         "source": "proxy-process.txt"
       }
@@ -200,8 +200,8 @@
     "summary": {
       "totalSourceFiles": 8,
       "validSourceFiles": 8,
-      "totalRules": 1033,
-      "validRules": 1033,
+      "totalRules": 1034,
+      "validRules": 1034,
       "builtFiles": 8
     }
   },

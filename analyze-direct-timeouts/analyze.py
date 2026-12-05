@@ -10,6 +10,7 @@ All runtime outputs live under this directory (analyze-direct-timeouts/):
   reports/geoip-cache.json           — GeoIP lookup cache
   reports/YYYY-MM-DD.{json,txt}      — human-readable report
   reports/latest.{json,txt}
+  reports/cn-persistent-timeouts.txt — CN/HK/MO timeouts at/above --min-hits (not added to proxy-ips)
 
 Does NOT git commit or push. Copy reports/proxy-ips.txt to Mac → review → npm run publish.
 
@@ -167,6 +168,7 @@ def extract_timeout_ips(log_text: str) -> Counter:
     for line in log_text.splitlines():
         if not is_direct_timeout_line(line):
             continue
+        seen_on_line: set[str] = set()
         for match in IPV4_RE.findall(line):
             try:
                 ip = ipaddress.IPv4Address(match)
@@ -174,7 +176,11 @@ def extract_timeout_ips(log_text: str) -> Counter:
                 continue
             if should_skip_ip(ip):
                 continue
-            counts[str(ip)] += 1
+            text = str(ip)
+            if text in seen_on_line:
+                continue
+            seen_on_line.add(text)
+            counts[text] += 1
     return counts
 
 
@@ -560,6 +566,7 @@ def format_text_report(report: dict, min_hits: int, outputs: dict) -> str:
         f"  Below threshold: {s['below_threshold']}",
         f"  Ruleset stale: {s['ruleset_stale']}",
         f"  Skipped country IPs ({','.join(s.get('country_skip', ['CN', 'HK']))}): {s['skipped_country_ips']}",
+        f"  CN persistent (>= {min_hits} hits, not for proxy-ips): {s.get('cn_persistent', 0)}",
         "",
         "Output files",
         f"  proxy-ips.txt: {outputs.get('proxy_ips', '(not written — report-only)')}",
@@ -588,6 +595,16 @@ def format_text_report(report: dict, min_hits: int, outputs: dict) -> str:
         lines.append("  Hint: restart side-router or clear cache.db (update_interval 1h)")
         lines.append("")
 
+    persistent = report.get("cn_persistent") or []
+    if persistent:
+        lines.append(">>> CN PERSISTENT — do not add to proxy-ips; reject a confirmed-dead host")
+        for item in persistent[:15]:
+            lines.append(
+                f"  {item['ip']} ({item.get('countryCode', '')}) hits={item['hits']}"
+            )
+        lines.append(f"  Full list: {outputs.get('cn_persistent', 'cn-persistent-timeouts.txt')}")
+        lines.append("")
+
     lines.extend(
         [
             "Next steps (Mac):",
@@ -598,6 +615,29 @@ def format_text_report(report: dict, min_hits: int, outputs: dict) -> str:
         ]
     )
     return "\n".join(lines)
+
+
+def write_cn_persistent_report(output_dir: Path, report: dict, min_hits: int) -> tuple[Path, list]:
+    """High-hit domestic timeouts. Review for reject rules; never merge into proxy-ips."""
+    rows = [
+        item
+        for item in report.get("skipped_country", [])
+        if item.get("hits", 0) >= min_hits
+    ]
+    rows.sort(key=lambda item: (-item["hits"], item["ip"]))
+    report["cn_persistent"] = rows
+    report["summary"]["cn_persistent"] = len(rows)
+    lines = [
+        "# Domestic (country-skip) direct timeouts at or above the hit threshold.",
+        "# Do not merge into proxy-ips.txt. Reject a host only after confirming it is unused.",
+        f"# min_hits={min_hits}",
+        "",
+    ]
+    for item in rows:
+        lines.append(f"{item['ip']}  hits={item['hits']}  {item.get('countryCode', '')}")
+    path = output_dir / "cn-persistent-timeouts.txt"
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return path, rows
 
 
 def write_reports(output_dir: Path, report: dict, text: str) -> None:
@@ -671,6 +711,8 @@ def main() -> None:
     report = build_analysis(
         ip_counts, networks, geo, history, args.min_hits, country_skip, prefix_len
     )
+    cn_path, _ = write_cn_persistent_report(output_dir, report, args.min_hits)
+    outputs["cn_persistent"] = str(cn_path)
 
     added_this_run: List[str] = []
     additions_path: Optional[Path] = None

@@ -11,6 +11,7 @@ fd7a:115c:a1e0::/48
 169.254.0.0/16
 224.0.0.0/4
 # 240.0.0.0/4 — 勿用于 TUN route_exclude（sing-box auto_redirect nft 会报 file exists）
+# 旁路由在 direct-ips 之前 reject 该段，避免拨号超时。此处保留，避免未升级的客户端把 E 类地址送进代理。
 240.0.0.0/4
 
 # IPv6 private networks (simplified for compatibility)

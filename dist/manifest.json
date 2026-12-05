@@ -1,7 +1,7 @@
 {
   "format": "sing-box-rule-set-manifest",
   "version": "1.0",
-  "generated": "2026-11-26T01:35:48.722Z",
+  "generated": "2026-12-05T14:02:46.024Z",
   "rules": [
     {
       "name": "direct-domains",
@@ -37,15 +37,15 @@
       "name": "direct-ips",
       "type": "ip-cidr",
       "file": "direct-ips.srs",
-      "size": 1065,
+      "size": 1208,
       "rules": {
         "total": 28,
         "valid": 28,
         "invalid": 0,
         "duplicate": 0
       },
-      "checksum": "5ea2bff5",
-      "lastModified": "2026-06-26T12:37:34.274Z",
+      "checksum": "d621485",
+      "lastModified": "2026-11-30T01:11:50.101Z",
       "description": "Direct connection IP CIDR rules"
     },
     {
@@ -67,15 +67,15 @@
       "name": "proxy-domains",
       "type": "domain-suffix",
       "file": "proxy-domains.srs",
-      "size": 5972,
+      "size": 5990,
       "rules": {
-        "total": 427,
-        "valid": 427,
+        "total": 428,
+        "valid": 428,
         "invalid": 0,
         "duplicate": 0
       },
-      "checksum": "566516af",
-      "lastModified": "2026-11-08T16:08:23.884Z",
+      "checksum": "ec39812",
+      "lastModified": "2026-12-05T14:02:28.799Z",
       "description": "Proxy connection domain rules"
     },
     {

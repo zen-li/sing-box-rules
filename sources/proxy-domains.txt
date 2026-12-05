@@ -452,3 +452,5 @@ cdn.pixabay.com
 canva.com
 stocksnap.io
 buysellads.com
+
+superlogical.com
