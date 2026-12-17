@@ -59,8 +59,8 @@
       "errors": [],
       "warnings": [],
       "stats": {
-        "total": 429,
-        "valid": 429,
+        "total": 431,
+        "valid": 431,
         "invalid": 0,
         "duplicate": 0
       }
@@ -85,8 +85,8 @@
       "errors": [],
       "warnings": [],
       "stats": {
-        "total": 179,
-        "valid": 179,
+        "total": 181,
+        "valid": 181,
         "invalid": 0,
         "duplicate": 0
       }
@@ -129,8 +129,8 @@
     "total_files": 11,
     "valid_files": 11,
     "invalid_files": 0,
-    "total_rules": 1044,
-    "valid_rules": 1044,
+    "total_rules": 1048,
+    "valid_rules": 1048,
     "invalid_rules": 0
   }
 }
