@@ -1,7 +1,7 @@
 {
   "format": "sing-box-rule-set-manifest",
   "version": "1.0",
-  "generated": "2026-12-17T14:53:40.264Z",
+  "generated": "2026-12-17T15:09:09.537Z",
   "rules": [
     {
       "name": "direct-domains",
@@ -97,15 +97,15 @@
       "name": "proxy-ips",
       "type": "ip-cidr",
       "file": "proxy-ips.srs",
-      "size": 8307,
+      "size": 8388,
       "rules": {
-        "total": 174,
-        "valid": 174,
+        "total": 179,
+        "valid": 179,
         "invalid": 0,
         "duplicate": 0
       },
-      "checksum": "7bc1ae41",
-      "lastModified": "2026-12-17T14:53:21.299Z",
+      "checksum": "385b22f2",
+      "lastModified": "2026-12-17T15:08:24.343Z",
       "description": "Proxy connection IP CIDR rules"
     },
     {
